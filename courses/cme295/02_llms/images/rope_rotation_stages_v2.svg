@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs>
+  <marker id="aq" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 Z" fill="#2563eb"/></marker>
+  <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 Z" fill="#e8820c"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 Z" fill="#94a3b8"/></marker>
+</defs>
+<rect x="1" y="1" width="958" height="318" rx="22" fill="#fcfcfd" stroke="#e2e8f0" stroke-width="2"/>
+<rect x="22" y="14" width="248" height="30" rx="15" fill="#ffe7a3"/>
+<text x="146" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#92400e">RoPE: rotate, then compare</text>
+
+<circle cx="720" cy="29" r="6" fill="#2563eb"/>
+<text x="732" y="34" font-size="13" font-weight="700" fill="#2563eb">query q</text>
+<circle cx="820" cy="29" r="6" fill="#e8820c"/>
+<text x="832" y="34" font-size="13" font-weight="700" fill="#e8820c">key k</text>
+
+<!--
+  First-quadrant panels: origin near lower-left of each plot band so
+  arrows fill the frame. Equal outer margin ~22px above titles/plot
+  and below axes.
+  Plot band: y 100 → 298. Origin y=278. Axes: right 120, up 150.
+-->
+<text x="40" y="70" font-size="15" font-weight="800" fill="#0f172a">1. Content</text>
+<text x="40" y="90" font-size="12.5" fill="#475569">before RoPE</text>
+<g transform="translate(70,278)">
+  <line x1="-16" y1="0" x2="200" y2="0" stroke="#e2e8f0" stroke-width="2"/>
+  <line x1="0" y1="16" x2="0" y2="-160" stroke="#e2e8f0" stroke-width="2"/>
+  <circle cx="0" cy="0" r="3.5" fill="#475569"/>
+  <line x1="0" y1="0" x2="118" y2="-68" stroke="#2563eb" stroke-width="3.2" stroke-linecap="round" marker-end="url(#aq)"/>
+  <line x1="0" y1="0" x2="108" y2="-22" stroke="#e8820c" stroke-width="3.2" stroke-linecap="round" marker-end="url(#ak)"/>
+  <text x="128" y="-74" font-size="14" font-weight="800" fill="#2563eb">q</text>
+  <text x="116" y="4" font-size="14" font-weight="800" fill="#e8820c">k</text>
+</g>
+
+<text x="340" y="70" font-size="15" font-weight="800" fill="#0f172a">2. Rotate by position</text>
+<text x="340" y="90" font-size="12.5" fill="#475569" font-family="'SF Mono',Menlo,Consolas,monospace">q by θₘ · k by θₙ</text>
+<g transform="translate(370,278)">
+  <line x1="-16" y1="0" x2="200" y2="0" stroke="#e2e8f0" stroke-width="2"/>
+  <line x1="0" y1="16" x2="0" y2="-160" stroke="#e2e8f0" stroke-width="2"/>
+  <circle cx="0" cy="0" r="3.5" fill="#475569"/>
+  <line x1="0" y1="0" x2="118" y2="-68" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#am)" opacity="0.7"/>
+  <line x1="0" y1="0" x2="108" y2="-22" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#am)" opacity="0.7"/>
+  <path d="M 96 -56 A 110 110 0 0 0 42 -128" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <path d="M 92 -18 A 95 95 0 0 0 58 -78" fill="none" stroke="#e8820c" stroke-width="2"/>
+  <line x1="0" y1="0" x2="48" y2="-138" stroke="#2563eb" stroke-width="3.2" stroke-linecap="round" marker-end="url(#aq)"/>
+  <line x1="0" y1="0" x2="72" y2="-96" stroke="#e8820c" stroke-width="3.2" stroke-linecap="round" marker-end="url(#ak)"/>
+  <text x="56" y="-148" font-size="13" font-weight="800" fill="#2563eb">θₘ</text>
+  <text x="90" y="-100" font-size="13" font-weight="800" fill="#e8820c">θₙ</text>
+</g>
+
+<text x="660" y="70" font-size="15" font-weight="800" fill="#0f172a">3. Score sees the gap</text>
+<text x="660" y="90" font-size="12.5" fill="#475569" font-family="'SF Mono',Menlo,Consolas,monospace">angle ∝ m − n</text>
+<g transform="translate(690,278)">
+  <line x1="-16" y1="0" x2="200" y2="0" stroke="#e2e8f0" stroke-width="2"/>
+  <line x1="0" y1="16" x2="0" y2="-160" stroke="#e2e8f0" stroke-width="2"/>
+  <circle cx="0" cy="0" r="3.5" fill="#475569"/>
+  <line x1="0" y1="0" x2="48" y2="-138" stroke="#2563eb" stroke-width="3.2" stroke-linecap="round" marker-end="url(#aq)"/>
+  <line x1="0" y1="0" x2="72" y2="-96" stroke="#e8820c" stroke-width="3.2" stroke-linecap="round" marker-end="url(#ak)"/>
+  <path d="M 38 -112 A 115 115 0 0 1 58 -82" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <text x="78" y="-108" font-size="14" font-weight="800" fill="#0f172a">θₘ − θₙ</text>
+  <text x="10" y="-148" font-size="14" font-weight="800" fill="#2563eb">q′</text>
+  <text x="84" y="-72" font-size="14" font-weight="800" fill="#e8820c">k′</text>
+</g>
+</svg>
