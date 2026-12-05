@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect x="1" y="1" width="958" height="468" rx="22" fill="#fcfcfd" stroke="#e2e8f0" stroke-width="2"/>
+<rect x="22" y="14" width="330" height="30" rx="15" fill="#ffe7a3"/>
+<text x="187" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#92400e">Who each position can pull from</text>
+<rect x="620" y="21" width="16" height="16" rx="3" fill="#bfdbfe" stroke="#60a5fa"/>
+<text x="642" y="34" font-size="13" fill="#475569">can pull from</text>
+<rect x="750" y="21" width="16" height="16" rx="3" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="772" y="34" font-size="13" fill="#475569">masked out</text>
+<text x="307.0" y="88" text-anchor="middle" font-size="15" font-weight="800" fill="#0f172a">Full causal</text>
+<text x="307.0" y="110" text-anchor="middle" font-size="12" fill="#475569">pulls from →</text>
+<text x="197.0" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">1</text>
+<text x="241.0" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">2</text>
+<text x="285.0" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">3</text>
+<text x="329.0" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">4</text>
+<text x="373.0" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">5</text>
+<text x="417.0" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">6</text>
+<text x="163" y="140" text-anchor="end" font-size="12" fill="#475569">position ↓</text>
+<text x="163" y="177.0" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">My 1</text>
+<rect x="177" y="152" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="221" y="152" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="265" y="152" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="309" y="152" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="353" y="152" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="397" y="152" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="163" y="221.0" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">teddy 2</text>
+<rect x="177" y="196" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="221" y="196" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="265" y="196" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="309" y="196" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="353" y="196" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="397" y="196" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="163" y="265.0" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">bear 3</text>
+<rect x="177" y="240" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="221" y="240" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="265" y="240" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="309" y="240" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="353" y="240" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="397" y="240" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="163" y="309.0" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">wears 4</text>
+<rect x="177" y="284" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="221" y="284" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="265" y="284" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="309" y="284" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="353" y="284" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="397" y="284" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="163" y="353.0" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">a 5</text>
+<rect x="177" y="328" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="221" y="328" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="265" y="328" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="309" y="328" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="353" y="328" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="397" y="328" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="163" y="397.0" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">bow 6</text>
+<rect x="177" y="372" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="221" y="372" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="265" y="372" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="309" y="372" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="353" y="372" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="397" y="372" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="174" y="370" width="266" height="44" rx="7" fill="none" stroke="#e8820c" stroke-width="2.5"/>
+<text x="747.0" y="88" text-anchor="middle" font-size="15" font-weight="800" fill="#0f172a">Local (window 3)</text>
+<text x="747.0" y="110" text-anchor="middle" font-size="12" fill="#475569">pulls from →</text>
+<text x="637.0" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">1</text>
+<text x="681.0" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">2</text>
+<text x="725.0" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">3</text>
+<text x="769.0" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">4</text>
+<text x="813.0" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">5</text>
+<text x="857.0" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">6</text>
+<text x="603" y="140" text-anchor="end" font-size="12" fill="#475569">position ↓</text>
+<text x="603" y="177.0" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">My 1</text>
+<rect x="617" y="152" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="661" y="152" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="705" y="152" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="749" y="152" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="793" y="152" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="837" y="152" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="603" y="221.0" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">teddy 2</text>
+<rect x="617" y="196" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="661" y="196" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="705" y="196" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="749" y="196" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="793" y="196" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="837" y="196" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="603" y="265.0" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">bear 3</text>
+<rect x="617" y="240" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="661" y="240" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="705" y="240" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="749" y="240" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="793" y="240" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="837" y="240" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="603" y="309.0" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">wears 4</text>
+<rect x="617" y="284" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="661" y="284" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="705" y="284" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="749" y="284" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="793" y="284" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="837" y="284" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="603" y="353.0" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">a 5</text>
+<rect x="617" y="328" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="661" y="328" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="705" y="328" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="749" y="328" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="793" y="328" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="837" y="328" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="603" y="397.0" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">bow 6</text>
+<rect x="617" y="372" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="661" y="372" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="705" y="372" width="40" height="40" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="749" y="372" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="793" y="372" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="837" y="372" width="40" height="40" rx="5" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.2"/>
+<rect x="614" y="370" width="266" height="44" rx="7" fill="none" stroke="#e8820c" stroke-width="2.5"/>
+<text x="307" y="446" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e8820c">bow: 1–6</text>
+<text x="747" y="446" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e8820c">bow: 4–6</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 370" width="960" height="370" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect x="1" y="1" width="958" height="368" rx="22" fill="#fcfcfd" stroke="#e2e8f0" stroke-width="2"/>
+<rect x="22" y="14" width="270" height="30" rx="15" fill="#ffe7a3"/>
+<text x="157.0" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#92400e">How far back bow reaches</text>
+<rect x="600" y="21" width="16" height="16" rx="4" fill="#e3efff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="622" y="34" font-size="13" fill="#475569">can reach bow</text>
+<rect x="740" y="21" width="16" height="16" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="762" y="34" font-size="13" fill="#475569">out of reach</text>
+<text x="346.0" y="84" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">pos 1</text>
+<text x="450.0" y="84" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">pos 2</text>
+<text x="554.0" y="84" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">pos 3</text>
+<text x="658.0" y="84" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">pos 4</text>
+<text x="762.0" y="84" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">pos 5</text>
+<text x="866.0" y="84" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">pos 6</text>
+<text x="40" y="128" font-size="15" font-weight="800" fill="#0f172a">1-layer model</text>
+<text x="40" y="147" font-size="12.5" fill="#475569">reaches back 2 steps</text>
+<text x="286" y="140" text-anchor="end" font-size="12" font-weight="700" fill="#94a3b8">My out of reach</text>
+<rect x="300" y="112" width="92" height="46" rx="9" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="346.0" y="140" text-anchor="middle" font-size="14" font-weight="800" fill="#94a3b8">My</text>
+<rect x="404" y="112" width="92" height="46" rx="9" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="450.0" y="140" text-anchor="middle" font-size="14" font-weight="800" fill="#94a3b8">teddy</text>
+<rect x="508" y="112" width="92" height="46" rx="9" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="554.0" y="140" text-anchor="middle" font-size="14" font-weight="800" fill="#94a3b8">bear</text>
+<rect x="612" y="112" width="92" height="46" rx="9" fill="#e3efff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="658.0" y="140" text-anchor="middle" font-size="14" font-weight="800" fill="#1d4ed8">wears</text>
+<rect x="716" y="112" width="92" height="46" rx="9" fill="#e3efff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="762.0" y="140" text-anchor="middle" font-size="14" font-weight="800" fill="#1d4ed8">a</text>
+<rect x="820" y="112" width="92" height="46" rx="9" fill="#fff3d6" stroke="#e8820c" stroke-width="1.6"/>
+<text x="866.0" y="140" text-anchor="middle" font-size="14" font-weight="800" fill="#92400e">bow</text>
+<rect x="24" y="180" width="912" height="74" rx="14" fill="#fff3d6" fill-opacity="0.55" stroke="#e8820c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="246" font-size="12.5" font-weight="800" fill="#e8820c">= the picture in §2</text>
+<text x="40" y="210" font-size="15" font-weight="800" fill="#0f172a">2-layer model</text>
+<text x="40" y="229" font-size="12.5" fill="#475569">reaches back 4 steps</text>
+<text x="286" y="222" text-anchor="end" font-size="12" font-weight="700" fill="#94a3b8">My out of reach</text>
+<rect x="300" y="194" width="92" height="46" rx="9" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="346.0" y="222" text-anchor="middle" font-size="14" font-weight="800" fill="#94a3b8">My</text>
+<rect x="404" y="194" width="92" height="46" rx="9" fill="#e3efff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="450.0" y="222" text-anchor="middle" font-size="14" font-weight="800" fill="#1d4ed8">teddy</text>
+<rect x="508" y="194" width="92" height="46" rx="9" fill="#e3efff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="554.0" y="222" text-anchor="middle" font-size="14" font-weight="800" fill="#1d4ed8">bear</text>
+<rect x="612" y="194" width="92" height="46" rx="9" fill="#e3efff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="658.0" y="222" text-anchor="middle" font-size="14" font-weight="800" fill="#1d4ed8">wears</text>
+<rect x="716" y="194" width="92" height="46" rx="9" fill="#e3efff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="762.0" y="222" text-anchor="middle" font-size="14" font-weight="800" fill="#1d4ed8">a</text>
+<rect x="820" y="194" width="92" height="46" rx="9" fill="#fff3d6" stroke="#e8820c" stroke-width="1.6"/>
+<text x="866.0" y="222" text-anchor="middle" font-size="14" font-weight="800" fill="#92400e">bow</text>
+<text x="40" y="292" font-size="15" font-weight="800" fill="#0f172a">3-layer model</text>
+<text x="40" y="311" font-size="12.5" fill="#475569">reaches back 6 steps</text>
+<text x="286" y="304" text-anchor="end" font-size="12" font-weight="700" fill="#1d4ed8">My reaches bow</text>
+<rect x="300" y="276" width="92" height="46" rx="9" fill="#e3efff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="346.0" y="304" text-anchor="middle" font-size="14" font-weight="800" fill="#1d4ed8">My</text>
+<rect x="404" y="276" width="92" height="46" rx="9" fill="#e3efff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="450.0" y="304" text-anchor="middle" font-size="14" font-weight="800" fill="#1d4ed8">teddy</text>
+<rect x="508" y="276" width="92" height="46" rx="9" fill="#e3efff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="554.0" y="304" text-anchor="middle" font-size="14" font-weight="800" fill="#1d4ed8">bear</text>
+<rect x="612" y="276" width="92" height="46" rx="9" fill="#e3efff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="658.0" y="304" text-anchor="middle" font-size="14" font-weight="800" fill="#1d4ed8">wears</text>
+<rect x="716" y="276" width="92" height="46" rx="9" fill="#e3efff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="762.0" y="304" text-anchor="middle" font-size="14" font-weight="800" fill="#1d4ed8">a</text>
+<rect x="820" y="276" width="92" height="46" rx="9" fill="#fff3d6" stroke="#e8820c" stroke-width="1.6"/>
+<text x="866.0" y="304" text-anchor="middle" font-size="14" font-weight="800" fill="#92400e">bow</text>
+</svg>

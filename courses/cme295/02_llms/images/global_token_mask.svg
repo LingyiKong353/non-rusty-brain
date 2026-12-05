@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" width="960" height="450" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect x="1" y="1" width="958" height="448" rx="22" fill="#fcfcfd" stroke="#e2e8f0" stroke-width="2"/>
+<rect x="22" y="14" width="330" height="30" rx="15" fill="#ffe7a3"/>
+<text x="187.0" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#92400e">Attention mask with a global token</text>
+<text x="171.0" y="108" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">G</text>
+<text x="213.0" y="108" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">My</text>
+<text x="255.0" y="108" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">teddy</text>
+<text x="297.0" y="108" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">bear</text>
+<text x="339.0" y="108" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">wears</text>
+<text x="381.0" y="108" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">a</text>
+<text x="423.0" y="108" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">bow</text>
+<text x="297.0" y="86" text-anchor="middle" font-size="12.5" fill="#475569">pulls from →</text>
+<text x="138" y="145.0" text-anchor="end" font-size="12" font-weight="700" fill="#7c3aed">G</text>
+<rect x="152" y="122" width="38" height="38" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<rect x="194" y="122" width="38" height="38" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<rect x="236" y="122" width="38" height="38" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<rect x="278" y="122" width="38" height="38" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<rect x="320" y="122" width="38" height="38" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<rect x="362" y="122" width="38" height="38" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<rect x="404" y="122" width="38" height="38" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<text x="138" y="187.0" text-anchor="end" font-size="12" font-weight="700" fill="#475569">My</text>
+<rect x="152" y="164" width="38" height="38" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<rect x="194" y="164" width="38" height="38" rx="6" fill="#e3efff" stroke="#93c5fd" stroke-width="1.3"/>
+<rect x="236" y="164" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="278" y="164" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="320" y="164" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="362" y="164" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="404" y="164" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="138" y="229.0" text-anchor="end" font-size="12" font-weight="700" fill="#475569">teddy</text>
+<rect x="152" y="206" width="38" height="38" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<rect x="194" y="206" width="38" height="38" rx="6" fill="#e3efff" stroke="#93c5fd" stroke-width="1.3"/>
+<rect x="236" y="206" width="38" height="38" rx="6" fill="#e3efff" stroke="#93c5fd" stroke-width="1.3"/>
+<rect x="278" y="206" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="320" y="206" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="362" y="206" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="404" y="206" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="138" y="271.0" text-anchor="end" font-size="12" font-weight="700" fill="#475569">bear</text>
+<rect x="152" y="248" width="38" height="38" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<rect x="194" y="248" width="38" height="38" rx="6" fill="#e3efff" stroke="#93c5fd" stroke-width="1.3"/>
+<rect x="236" y="248" width="38" height="38" rx="6" fill="#e3efff" stroke="#93c5fd" stroke-width="1.3"/>
+<rect x="278" y="248" width="38" height="38" rx="6" fill="#e3efff" stroke="#93c5fd" stroke-width="1.3"/>
+<rect x="320" y="248" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="362" y="248" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="404" y="248" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="138" y="313.0" text-anchor="end" font-size="12" font-weight="700" fill="#475569">wears</text>
+<rect x="152" y="290" width="38" height="38" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<rect x="194" y="290" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="236" y="290" width="38" height="38" rx="6" fill="#e3efff" stroke="#93c5fd" stroke-width="1.3"/>
+<rect x="278" y="290" width="38" height="38" rx="6" fill="#e3efff" stroke="#93c5fd" stroke-width="1.3"/>
+<rect x="320" y="290" width="38" height="38" rx="6" fill="#e3efff" stroke="#93c5fd" stroke-width="1.3"/>
+<rect x="362" y="290" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="404" y="290" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="138" y="355.0" text-anchor="end" font-size="12" font-weight="700" fill="#475569">a</text>
+<rect x="152" y="332" width="38" height="38" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<rect x="194" y="332" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="236" y="332" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="278" y="332" width="38" height="38" rx="6" fill="#e3efff" stroke="#93c5fd" stroke-width="1.3"/>
+<rect x="320" y="332" width="38" height="38" rx="6" fill="#e3efff" stroke="#93c5fd" stroke-width="1.3"/>
+<rect x="362" y="332" width="38" height="38" rx="6" fill="#e3efff" stroke="#93c5fd" stroke-width="1.3"/>
+<rect x="404" y="332" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="138" y="397.0" text-anchor="end" font-size="12" font-weight="700" fill="#475569">bow</text>
+<rect x="152" y="374" width="38" height="38" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<rect x="194" y="374" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="236" y="374" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="278" y="374" width="38" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="320" y="374" width="38" height="38" rx="6" fill="#e3efff" stroke="#93c5fd" stroke-width="1.3"/>
+<rect x="362" y="374" width="38" height="38" rx="6" fill="#e3efff" stroke="#93c5fd" stroke-width="1.3"/>
+<rect x="404" y="374" width="38" height="38" rx="6" fill="#e3efff" stroke="#93c5fd" stroke-width="1.3"/>
+<rect x="149" y="371" width="296" height="44" rx="8" fill="none" stroke="#e8820c" stroke-width="2.5"/>
+<rect x="520" y="130" width="26" height="26" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.3"/>
+<text x="560" y="142" font-size="14" font-weight="800" fill="#0f172a">G's row and column: always open</text>
+<text x="560" y="161" font-size="12.5" fill="#475569">G pulls from everyone; everyone pulls from G</text>
+<rect x="520" y="196" width="26" height="26" rx="6" fill="#e3efff" stroke="#93c5fd" stroke-width="1.3"/>
+<text x="560" y="208" font-size="14" font-weight="800" fill="#0f172a">Local band: window t, t−1, t−2</text>
+<text x="560" y="227" font-size="12.5" fill="#475569">same band as in §1</text>
+<rect x="520" y="262" width="26" height="26" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="560" y="274" font-size="14" font-weight="800" fill="#0f172a">Masked</text>
+<text x="560" y="293" font-size="12.5" fill="#475569">too far back, or in the future</text>
+<rect x="520" y="328" width="26" height="26" rx="6" fill="none" stroke="#e8820c" stroke-width="2.5"/>
+<text x="560" y="340" font-size="14" font-weight="800" fill="#0f172a">Row bow: G + wears, a, bow</text>
+<text x="560" y="359" font-size="12.5" fill="#475569">My arrives through the G column</text>
+<text x="520" y="400" font-size="13" font-weight="700" fill="#475569">Total: 7 (G row) + 21 (words) = 28 scores</text>
+</svg>

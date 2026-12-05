@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs>
+  <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.12"/></filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1.5 L9 5 L0 8.5 Z" fill="#64748b"/></marker>
+</defs>
+<rect x="1" y="1" width="958" height="418" rx="22" fill="#fcfcfd" stroke="#e2e8f0" stroke-width="2"/>
+<rect x="22" y="14" width="268" height="30" rx="15" fill="#ffe7a3"/>
+<text x="156" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#92400e">Shared setup, then choices</text>
+
+<!-- shared setup -->
+<text x="48" y="78" font-size="14" font-weight="800" fill="#0f172a">Shared every step</text>
+<g filter="url(#sh)">
+  <rect x="48" y="92" width="160" height="56" rx="10" fill="#e3efff" stroke="#93c5fd" stroke-width="1.5"/>
+</g>
+<text x="128" y="116" text-anchor="middle" font-size="14" font-weight="800" fill="#1d4ed8">logits</text>
+<text x="128" y="134" text-anchor="middle" font-size="12" fill="#475569">one score / token</text>
+
+<line x1="208" y1="120" x2="248" y2="120" stroke="#64748b" stroke-width="2.5" marker-end="url(#arr)"/>
+
+<g filter="url(#sh)">
+  <rect x="248" y="92" width="160" height="56" rx="10" fill="#e3efff" stroke="#93c5fd" stroke-width="1.5"/>
+</g>
+<text x="328" y="116" text-anchor="middle" font-size="14" font-weight="800" fill="#1d4ed8">softmax</text>
+<text x="328" y="134" text-anchor="middle" font-size="12" fill="#475569">→ probabilities</text>
+
+<line x1="408" y1="120" x2="448" y2="120" stroke="#64748b" stroke-width="2.5" marker-end="url(#arr)"/>
+
+<g filter="url(#sh)">
+  <rect x="448" y="92" width="200" height="56" rx="10" fill="#e3efff" stroke="#93c5fd" stroke-width="1.5"/>
+</g>
+<text x="548" y="116" text-anchor="middle" font-size="14" font-weight="800" fill="#1d4ed8">next-token dist.</text>
+<text x="548" y="134" text-anchor="middle" font-size="12" fill="#475569">then pick a rule</text>
+
+<!-- choices label -->
+<text x="48" y="196" font-size="14" font-weight="800" fill="#0f172a">Decoding choices (alternatives / mix-ins)</text>
+
+<!-- row 1: next-token pickers -->
+<g filter="url(#sh)">
+  <rect x="48" y="214" width="280" height="72" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+</g>
+<text x="64" y="240" font-size="14" font-weight="800" fill="#0f172a">Greedy</text>
+<text x="64" y="262" font-size="12.5" fill="#475569">always take the max token</text>
+
+<g filter="url(#sh)">
+  <rect x="340" y="214" width="280" height="72" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+</g>
+<text x="356" y="240" font-size="14" font-weight="800" fill="#0f172a">Sample + temperature</text>
+<text x="356" y="262" font-size="12.5" fill="#475569">T sharpens or flattens, then draw</text>
+
+<g filter="url(#sh)">
+  <rect x="632" y="214" width="280" height="72" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+</g>
+<text x="648" y="240" font-size="14" font-weight="800" fill="#0f172a">Sample + top-p</text>
+<text x="648" y="262" font-size="12.5" fill="#475569">keep a probability mass, then draw</text>
+
+<!-- row 2: add-ons / other goals -->
+<g filter="url(#sh)">
+  <rect x="48" y="304" width="280" height="72" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+</g>
+<text x="64" y="330" font-size="14" font-weight="800" fill="#0f172a">Guided decoding</text>
+<text x="64" y="352" font-size="12.5" fill="#475569">force a format (e.g. JSON)</text>
+
+<g filter="url(#sh)">
+  <rect x="340" y="304" width="280" height="72" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+</g>
+<text x="356" y="330" font-size="14" font-weight="800" fill="#0f172a">Self-consistency</text>
+<text x="356" y="352" font-size="12.5" fill="#475569">sample many paths, then vote</text>
+
+<g filter="url(#sh)">
+  <rect x="632" y="304" width="280" height="72" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+</g>
+<text x="648" y="330" font-size="14" font-weight="800" fill="#0f172a">Beam / full sequence</text>
+<text x="648" y="352" font-size="12.5" fill="#475569">search over prefixes, not one step</text>
+</svg>
