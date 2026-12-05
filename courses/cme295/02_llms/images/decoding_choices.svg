@@ -50,8 +50,8 @@
 <g filter="url(#sh)">
   <rect x="632" y="214" width="280" height="72" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
 </g>
-<text x="648" y="240" font-size="14" font-weight="800" fill="#0f172a">Sample + top-p</text>
-<text x="648" y="262" font-size="12.5" fill="#475569">keep a probability mass, then draw</text>
+<text x="648" y="240" font-size="14" font-weight="800" fill="#0f172a">Sample + top-k / top-p</text>
+<text x="648" y="262" font-size="12.5" fill="#475569">keep k tokens or a probability mass</text>
 
 <!-- row 2: add-ons / other goals -->
 <g filter="url(#sh)">
