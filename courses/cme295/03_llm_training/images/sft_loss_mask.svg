@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="900" height="250" fill="#ffffff"/>
+
+  <!-- prompt block -->
+  <rect x="20" y="40" width="300" height="56" rx="8" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5"/>
+  <text x="170" y="64" font-size="14" text-anchor="middle" fill="#455a64">&lt;|user|&gt; Can I put my teddy bear</text>
+  <text x="170" y="84" font-size="14" text-anchor="middle" fill="#455a64">in the washer? &lt;|end|&gt; &lt;|assistant|&gt;</text>
+  <text x="170" y="28" font-size="14" font-weight="bold" text-anchor="middle" fill="#546e7a">Prompt (13 tokens)</text>
+
+  <!-- response tokens -->
+  <text x="607" y="28" font-size="14" font-weight="bold" text-anchor="middle" fill="#1565c0">Response (7 tokens)</text>
+  <g font-size="14" text-anchor="middle">
+    <rect x="340" y="40" width="70" height="56" rx="8" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5"/>
+    <text x="375" y="73" fill="#0d47a1">No</text>
+    <rect x="416" y="40" width="70" height="56" rx="8" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5"/>
+    <text x="451" y="73" fill="#0d47a1">.</text>
+    <rect x="492" y="40" width="70" height="56" rx="8" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5"/>
+    <text x="527" y="73" fill="#0d47a1">Hand</text>
+    <rect x="568" y="40" width="70" height="56" rx="8" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5"/>
+    <text x="603" y="73" fill="#0d47a1">wash</text>
+    <rect x="644" y="40" width="70" height="56" rx="8" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5"/>
+    <text x="679" y="73" fill="#0d47a1">it</text>
+    <rect x="720" y="40" width="70" height="56" rx="8" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5"/>
+    <text x="755" y="73" fill="#0d47a1">.</text>
+    <rect x="796" y="40" width="84" height="56" rx="8" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5"/>
+    <text x="838" y="73" fill="#0d47a1">&lt;|end|&gt;</text>
+  </g>
+
+  <!-- loss row -->
+  <text x="20" y="130" font-size="13" fill="#37474f">Loss per token (−ln p)</text>
+  <rect x="20" y="140" width="300" height="40" rx="8" fill="#ffffff" stroke="#b0bec5" stroke-dasharray="5,4"/>
+  <text x="170" y="165" font-size="14" text-anchor="middle" fill="#78909c">ignored: not counted</text>
+  <g font-size="14" text-anchor="middle" fill="#c62828" font-weight="bold">
+    <text x="375" y="165">1.20</text>
+    <text x="451" y="165">0.11</text>
+    <text x="527" y="165">0.92</text>
+    <text x="603" y="165">0.22</text>
+    <text x="679" y="165">0.36</text>
+    <text x="755" y="165">0.05</text>
+    <text x="838" y="165">0.51</text>
+  </g>
+
+  <text x="450" y="220" font-size="15" text-anchor="middle" fill="#263238">Loss = average over the response only: 3.37 / 7 = <tspan font-weight="bold">0.48</tspan></text>
+</svg>

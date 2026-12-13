@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#455a64"/>
+    </marker>
+  </defs>
+  <rect width="900" height="300" fill="#ffffff"/>
+
+  <!-- RLHF row -->
+  <text x="20" y="30" font-size="16" font-weight="bold" fill="#6a1b9a">RLHF: two stages</text>
+  <rect x="20" y="45" width="150" height="60" rx="8" fill="#eceff1" stroke="#78909c" stroke-width="1.5"/>
+  <text x="95" y="72" font-size="14" text-anchor="middle" fill="#37474f">Preference</text>
+  <text x="95" y="90" font-size="14" text-anchor="middle" fill="#37474f">pairs</text>
+  <path d="M170,75 L210,75" stroke="#455a64" stroke-width="1.8" marker-end="url(#a)"/>
+  <rect x="215" y="45" width="170" height="60" rx="8" fill="#f3e5f5" stroke="#8e24aa" stroke-width="1.5"/>
+  <text x="300" y="72" font-size="14" text-anchor="middle" fill="#4a148c">1. Train a</text>
+  <text x="300" y="90" font-size="14" text-anchor="middle" fill="#4a148c">reward model</text>
+  <path d="M385,75 L425,75" stroke="#455a64" stroke-width="1.8" marker-end="url(#a)"/>
+  <rect x="430" y="45" width="270" height="60" rx="8" fill="#f3e5f5" stroke="#8e24aa" stroke-width="1.5"/>
+  <text x="565" y="72" font-size="14" text-anchor="middle" fill="#4a148c">2. RL loop: LLM writes an answer,</text>
+  <text x="565" y="90" font-size="14" text-anchor="middle" fill="#4a148c">reward model scores it, LLM updates</text>
+  <path d="M520,105 C520,135 610,135 610,108" stroke="#8e24aa" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+  <text x="565" y="150" font-size="12" text-anchor="middle" fill="#6a1b9a">repeat many times, on a leash to the SFT model</text>
+  <path d="M700,75 L740,75" stroke="#455a64" stroke-width="1.8" marker-end="url(#a)"/>
+  <rect x="745" y="45" width="135" height="60" rx="8" fill="#e8f5e9" stroke="#43a047" stroke-width="1.5"/>
+  <text x="812" y="72" font-size="14" text-anchor="middle" fill="#1b5e20">Tuned</text>
+  <text x="812" y="90" font-size="14" text-anchor="middle" fill="#1b5e20">LLM</text>
+
+  <!-- DPO row -->
+  <text x="20" y="200" font-size="16" font-weight="bold" fill="#00838f">DPO: one stage</text>
+  <rect x="20" y="215" width="150" height="60" rx="8" fill="#eceff1" stroke="#78909c" stroke-width="1.5"/>
+  <text x="95" y="242" font-size="14" text-anchor="middle" fill="#37474f">Preference</text>
+  <text x="95" y="260" font-size="14" text-anchor="middle" fill="#37474f">pairs</text>
+  <path d="M170,245 L210,245" stroke="#455a64" stroke-width="1.8" marker-end="url(#a)"/>
+  <rect x="215" y="215" width="485" height="60" rx="8" fill="#e0f7fa" stroke="#00acc1" stroke-width="1.5"/>
+  <text x="457" y="242" font-size="14" text-anchor="middle" fill="#006064">Train the LLM directly on the pairs:</text>
+  <text x="457" y="260" font-size="14" text-anchor="middle" fill="#006064">raise the chosen answer, lower the rejected one (no reward model, no RL)</text>
+  <path d="M700,245 L740,245" stroke="#455a64" stroke-width="1.8" marker-end="url(#a)"/>
+  <rect x="745" y="215" width="135" height="60" rx="8" fill="#e8f5e9" stroke="#43a047" stroke-width="1.5"/>
+  <text x="812" y="242" font-size="14" text-anchor="middle" fill="#1b5e20">Tuned</text>
+  <text x="812" y="260" font-size="14" text-anchor="middle" fill="#1b5e20">LLM</text>
+</svg>

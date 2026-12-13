@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="780" viewBox="0 0 760 780" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="760" height="780" fill="#ffffff"/>
+  <rect x="16" y="12" width="728" height="752" rx="16" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+
+  <text x="40" y="48" font-size="16" font-weight="700" fill="#111827">Visual intuition</text>
+
+  <text x="380" y="88" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Original problem</text>
+  <text x="380" y="110" font-size="14" fill="#4b5563" text-anchor="middle">Solve 2x + 3 = 11.</text>
+
+  <line x1="380" y1="122" x2="380" y2="142" stroke="#d1d5db" stroke-width="1.4"/>
+  <line x1="190" y1="142" x2="570" y2="142" stroke="#d1d5db" stroke-width="1.4"/>
+  <line x1="190" y1="142" x2="190" y2="162" stroke="#d1d5db" stroke-width="1.4"/>
+  <line x1="570" y1="142" x2="570" y2="162" stroke="#d1d5db" stroke-width="1.4"/>
+
+  <rect x="40" y="162" width="300" height="150" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="56" y="188" font-size="15" font-weight="700" fill="#111827">Student</text>
+  <text x="56" y="208" font-size="13" fill="#6b7280">Original prompt only</text>
+  <line x1="56" y1="220" x2="324" y2="220" stroke="#f3f4f6" stroke-width="1"/>
+  <text x="56" y="246" font-size="14" fill="#374151">Solve 2x + 3 = 11.</text>
+  <text x="56" y="268" font-size="13" fill="#6b7280">Generates its own reasoning</text>
+  <text x="56" y="292" font-size="14" fill="#111827">2x = __</text>
+
+  <rect x="420" y="162" width="300" height="150" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="436" y="188" font-size="15" font-weight="700" fill="#111827">Teacher</text>
+  <text x="436" y="208" font-size="13" fill="#6b7280">Same model, extra information</text>
+  <line x1="436" y1="220" x2="704" y2="220" stroke="#f3f4f6" stroke-width="1"/>
+  <text x="436" y="246" font-size="14" fill="#374151">Solve 2x + 3 = 11.</text>
+  <rect x="436" y="260" width="120" height="32" rx="8" fill="#e7f8ee" stroke="#1f9d55"/>
+  <text x="496" y="281" font-size="14" font-weight="600" fill="#178a48" text-anchor="middle">Hint: x = 4</text>
+
+  <rect x="40" y="336" width="680" height="40" rx="10" fill="#f9fafb" stroke="#e5e7eb"/>
+  <text x="380" y="361" font-size="15" font-weight="600" fill="#111827" text-anchor="middle">Shared student-generated prefix: 2x =</text>
+
+  <text x="40" y="404" font-size="13" fill="#6b7280">Student predictions</text>
+  <text x="400" y="404" font-size="13" fill="#6b7280">Teacher predictions with hint</text>
+
+  <text x="40" y="432" font-size="14" fill="#374151">8</text>
+  <text x="360" y="432" font-size="13" fill="#6b7280" text-anchor="end">40%</text>
+  <rect x="40" y="440" width="200" height="10" rx="5" fill="#eef2f7"/>
+  <rect x="40" y="440" width="80" height="10" rx="5" fill="#5b8def"/>
+
+  <text x="400" y="432" font-size="14" fill="#374151">8</text>
+  <text x="720" y="432" font-size="13" fill="#6b7280" text-anchor="end">90%</text>
+  <rect x="400" y="440" width="200" height="10" rx="5" fill="#eef2f7"/>
+  <rect x="400" y="440" width="180" height="10" rx="5" fill="#22a559"/>
+
+  <text x="40" y="472" font-size="14" fill="#374151">14</text>
+  <text x="360" y="472" font-size="13" fill="#6b7280" text-anchor="end">50%</text>
+  <rect x="40" y="480" width="200" height="10" rx="5" fill="#eef2f7"/>
+  <rect x="40" y="480" width="100" height="10" rx="5" fill="#5b8def"/>
+
+  <text x="400" y="472" font-size="14" fill="#374151">14</text>
+  <text x="720" y="472" font-size="13" fill="#6b7280" text-anchor="end">5%</text>
+  <rect x="400" y="480" width="200" height="10" rx="5" fill="#eef2f7"/>
+  <rect x="400" y="480" width="10" height="10" rx="5" fill="#22a559"/>
+
+  <text x="40" y="512" font-size="14" fill="#374151">Other</text>
+  <text x="360" y="512" font-size="13" fill="#6b7280" text-anchor="end">10%</text>
+  <rect x="40" y="520" width="200" height="10" rx="5" fill="#eef2f7"/>
+  <rect x="40" y="520" width="20" height="10" rx="5" fill="#5b8def"/>
+
+  <text x="400" y="512" font-size="14" fill="#374151">Other</text>
+  <text x="720" y="512" font-size="13" fill="#6b7280" text-anchor="end">5%</text>
+  <rect x="400" y="520" width="200" height="10" rx="5" fill="#eef2f7"/>
+  <rect x="400" y="520" width="10" height="10" rx="5" fill="#22a559"/>
+
+  <text x="380" y="560" font-size="18" fill="#9ca3af" text-anchor="middle">&#8595;</text>
+
+  <text x="380" y="592" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Distillation loss</text>
+  <text x="380" y="614" font-size="14" fill="#4b5563" text-anchor="middle">Bring student predictions closer to teacher predictions</text>
+
+  <text x="380" y="648" font-size="18" fill="#9ca3af" text-anchor="middle">&#8595;</text>
+
+  <text x="380" y="680" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Improved student</text>
+  <text x="380" y="702" font-size="14" fill="#4b5563" text-anchor="middle">At inference, no hint is required.</text>
+
+  <text x="40" y="748" font-size="12" fill="#9ca3af">Illustrative token probabilities. Improvement depends on the quality of the teacher's guidance.</text>
+</svg>

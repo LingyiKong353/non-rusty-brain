@@ -1,0 +1,278 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1766" height="900" viewBox="0 0 1766 900" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1766" height="900" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="grow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8eb6f6"/>
+      <stop offset="0.48" stop-color="#74cdc4"/>
+      <stop offset="1" stop-color="#5ec888"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-8%" y="-6%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.2" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <symbol id="bear" viewBox="-18 -20 36 40">
+      <circle cx="-11" cy="-13" r="6.5" fill="#c9956b"/>
+      <circle cx="11" cy="-13" r="6.5" fill="#c9956b"/>
+      <circle cx="-11" cy="-13" r="3" fill="#a87550"/>
+      <circle cx="11" cy="-13" r="3" fill="#a87550"/>
+      <circle cx="0" cy="0" r="14" fill="#e4b483"/>
+      <circle cx="-5" cy="-1.5" r="1.7" fill="#4a3428"/>
+      <circle cx="5" cy="-1.5" r="1.7" fill="#4a3428"/>
+      <ellipse cx="0" cy="5" rx="5.2" ry="3.6" fill="#f6d7b8"/>
+      <ellipse cx="0" cy="4.2" rx="2.1" ry="1.4" fill="#6b4634"/>
+    </symbol>
+    <symbol id="iconData" viewBox="0 0 16 16">
+      <ellipse cx="8" cy="4" rx="6" ry="2.2" fill="none" stroke="#64748b" stroke-width="1.4"/>
+      <path d="M2 4v3.2c0 1.2 2.7 2.2 6 2.2s6-1 6-2.2V4" fill="none" stroke="#64748b" stroke-width="1.4"/>
+      <path d="M2 7.2v3.2c0 1.2 2.7 2.2 6 2.2s6-1 6-2.2V7.2" fill="none" stroke="#64748b" stroke-width="1.4"/>
+    </symbol>
+    <symbol id="iconFeedback" viewBox="0 0 16 16">
+      <rect x="1.2" y="1.5" width="13.6" height="9.2" rx="2" fill="none" stroke="#64748b" stroke-width="1.4"/>
+      <path d="M4.5 10.7 L4.2 14 L8 10.7" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="iconGains" viewBox="0 0 16 16">
+      <path d="M1.5 12.5 L5.2 8.2 L8 10.2 L14 3.5" fill="none" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M10 3.5 H14 V7.5" fill="none" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+
+  <text x="883" y="40" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">The LLM Training Pipeline: One Model, Growing Capabilities</text>
+  <text x="883" y="68" text-anchor="middle" font-size="15" fill="#64748b">The same next-token model, trained with different data and feedback signals, to go from "a good text completer" to "a helpful, reliable text assistant."</text>
+
+  <!-- arrows sit in the 18px gaps, centered on the illustration -->
+  <g fill="#94a3b8">
+    <polygon points="300,430 312,436 300,442"/>
+    <polygon points="590,430 602,436 590,442"/>
+    <polygon points="880,430 892,436 880,442"/>
+    <polygon points="1170,430 1182,436 1170,442"/>
+    <polygon points="1460,430 1472,436 1460,442"/>
+  </g>
+
+  <!-- 1 Pretraining -->
+  <g transform="translate(22,92)">
+    <rect width="272" height="700" rx="18" fill="#e7f2fc" stroke="#d4e6f8" filter="url(#cardShadow)"/>
+    <circle cx="28" cy="30" r="13" fill="#3b82f6"/>
+    <text x="28" y="35" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text>
+    <text x="50" y="35" font-size="16" font-weight="700" fill="#0f172a">Pretraining</text>
+    <text x="16" y="68" font-size="13" fill="#475569"><tspan font-weight="700" fill="#334155">Goal:</tspan> Learn language and</text>
+    <text x="16" y="86" font-size="13" fill="#475569">world knowledge.</text>
+    <rect x="14" y="124" width="244" height="284" rx="14" fill="#ffffff" stroke="#e6eef6"/>
+    <g transform="translate(14,124)">
+      <rect x="28" y="48" width="112" height="128" rx="10" fill="#f8fafc" stroke="#d5deea" stroke-width="1.4"/>
+      <rect x="42" y="64" width="40" height="22" rx="5" fill="#3b82f6"/>
+      <text x="62" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">&lt;/&gt;</text>
+      <rect x="42" y="98" width="82" height="5" rx="2" fill="#e2e8f0"/>
+      <rect x="42" y="110" width="68" height="5" rx="2" fill="#e2e8f0"/>
+      <rect x="42" y="122" width="76" height="5" rx="2" fill="#e2e8f0"/>
+      <rect x="42" y="134" width="58" height="5" rx="2" fill="#e2e8f0"/>
+      <rect x="86" y="118" width="112" height="128" rx="10" fill="#ffffff" stroke="#d5deea" stroke-width="1.4"/>
+      <rect x="100" y="134" width="40" height="22" rx="5" fill="#60a5fa"/>
+      <text x="120" y="150" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">&lt;/&gt;</text>
+      <rect x="100" y="168" width="82" height="5" rx="2" fill="#e2e8f0"/>
+      <rect x="100" y="180" width="64" height="5" rx="2" fill="#e2e8f0"/>
+      <rect x="100" y="192" width="74" height="5" rx="2" fill="#e2e8f0"/>
+      <rect x="100" y="204" width="52" height="5" rx="2" fill="#e2e8f0"/>
+      <rect x="154" y="176" width="68" height="86" rx="4" fill="#f6c445" stroke="#e2b12f" stroke-width="1"/>
+      <rect x="154" y="176" width="10" height="86" fill="#e0aa2e"/>
+      <polygon points="180,176 196,176 188,196" fill="#ef5350"/>
+      <rect x="170" y="206" width="42" height="4" rx="2" fill="#fff6d0"/>
+      <rect x="170" y="216" width="32" height="4" rx="2" fill="#fff6d0"/>
+      <rect x="170" y="226" width="38" height="4" rx="2" fill="#fff6d0"/>
+    </g>
+    <use href="#iconData" x="16" y="428" width="16" height="16"/>
+    <text x="40" y="441" font-size="13" font-weight="700" fill="#1e293b">Data</text>
+    <text x="40" y="460" font-size="12.5" fill="#64748b">Web, books, code, ...</text>
+    <use href="#iconFeedback" x="16" y="502" width="16" height="16"/>
+    <text x="40" y="515" font-size="13" font-weight="700" fill="#1e293b">Feedback</text>
+    <text x="40" y="534" font-size="12.5" fill="#64748b">Next-token prediction</text>
+    <use href="#iconGains" x="16" y="576" width="16" height="16"/>
+    <text x="40" y="589" font-size="13" font-weight="700" fill="#1e293b">Gains</text>
+    <text x="40" y="608" font-size="12.5" fill="#64748b">General knowledge,</text>
+    <text x="40" y="626" font-size="12.5" fill="#64748b">language, basic reasoning</text>
+  </g>
+
+  <!-- 2 Mid-training -->
+  <g transform="translate(312,92)">
+    <rect width="272" height="700" rx="18" fill="#e5f7f6" stroke="#cceeea" filter="url(#cardShadow)"/>
+    <circle cx="28" cy="30" r="13" fill="#14b8a6"/>
+    <text x="28" y="35" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text>
+    <text x="50" y="35" font-size="16" font-weight="700" fill="#0f172a">Mid-training</text>
+    <text x="16" y="68" font-size="13" fill="#475569"><tspan font-weight="700" fill="#334155">Goal:</tspan> Strengthen specific</text>
+    <text x="16" y="86" font-size="13" fill="#475569">capabilities (e.g., long context,</text>
+    <text x="16" y="104" font-size="13" fill="#475569">reasoning, domain skills).</text>
+    <rect x="14" y="124" width="244" height="284" rx="14" fill="#ffffff" stroke="#e5f3f2"/>
+    <g transform="translate(14,124)">
+      <rect x="22" y="46" width="188" height="176" rx="12" fill="#f8fafc" stroke="#d5e7ea" stroke-width="1.4"/>
+      <rect x="40" y="78" width="140" height="6" rx="3" fill="#dbe4ea"/>
+      <rect x="40" y="96" width="152" height="6" rx="3" fill="#dbe4ea"/>
+      <rect x="40" y="114" width="124" height="6" rx="3" fill="#dbe4ea"/>
+      <rect x="40" y="132" width="148" height="6" rx="3" fill="#dbe4ea"/>
+      <rect x="40" y="150" width="108" height="6" rx="3" fill="#dbe4ea"/>
+      <rect x="40" y="168" width="132" height="6" rx="3" fill="#dbe4ea"/>
+      <rect x="128" y="28" width="78" height="30" rx="15" fill="#14b8a6"/>
+      <text x="167" y="48" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">128K+</text>
+    </g>
+    <use href="#iconData" x="16" y="428" width="16" height="16"/>
+    <text x="40" y="441" font-size="13" font-weight="700" fill="#1e293b">Data</text>
+    <text x="40" y="460" font-size="12.5" fill="#64748b">Targeted, high-quality,</text>
+    <text x="40" y="478" font-size="12.5" fill="#64748b">long documents</text>
+    <use href="#iconFeedback" x="16" y="502" width="16" height="16"/>
+    <text x="40" y="515" font-size="13" font-weight="700" fill="#1e293b">Feedback</text>
+    <text x="40" y="534" font-size="12.5" fill="#64748b">Next-token prediction</text>
+    <use href="#iconGains" x="16" y="576" width="16" height="16"/>
+    <text x="40" y="589" font-size="13" font-weight="700" fill="#1e293b">Gains</text>
+    <text x="40" y="608" font-size="12.5" fill="#64748b">Read long texts, stronger</text>
+    <text x="40" y="626" font-size="12.5" fill="#64748b">domain and reasoning skills</text>
+  </g>
+
+  <!-- 3 SFT -->
+  <g transform="translate(602,92)">
+    <rect width="272" height="700" rx="18" fill="#f4ecfc" stroke="#e6d8f6" filter="url(#cardShadow)"/>
+    <circle cx="28" cy="28" r="13" fill="#8b5cf6"/>
+    <text x="28" y="33" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text>
+    <text x="50" y="26" font-size="16" font-weight="700" fill="#0f172a">SFT</text>
+    <text x="50" y="44" font-size="12" fill="#64748b">(Supervised Finetuning)</text>
+    <text x="16" y="72" font-size="13" fill="#475569"><tspan font-weight="700" fill="#334155">Goal:</tspan> Learn how to be an</text>
+    <text x="16" y="90" font-size="13" fill="#475569">assistant (follow instructions,</text>
+    <text x="16" y="108" font-size="13" fill="#475569">answer helpfully).</text>
+    <rect x="14" y="124" width="244" height="284" rx="14" fill="#ffffff" stroke="#f0e7f8"/>
+    <g transform="translate(14,124)">
+      <rect x="18" y="28" width="196" height="58" rx="14" fill="#f1f5f9"/>
+      <text x="32" y="52" font-size="13" fill="#334155">Can I wash my</text>
+      <text x="32" y="70" font-size="13" fill="#334155">teddy bear?</text>
+      <use href="#bear" x="16" y="112" width="40" height="44"/>
+      <rect x="58" y="108" width="172" height="72" rx="16" fill="#7c6bed"/>
+      <text x="72" y="138" font-size="13" fill="#ffffff">Use a gentle cycle</text>
+      <text x="72" y="158" font-size="13" fill="#ffffff">and mild detergent.</text>
+    </g>
+    <use href="#iconData" x="16" y="428" width="16" height="16"/>
+    <text x="40" y="441" font-size="13" font-weight="700" fill="#1e293b">Data</text>
+    <text x="40" y="460" font-size="12.5" fill="#64748b">Prompt-response</text>
+    <text x="40" y="478" font-size="12.5" fill="#64748b">demonstrations</text>
+    <use href="#iconFeedback" x="16" y="502" width="16" height="16"/>
+    <text x="40" y="515" font-size="13" font-weight="700" fill="#1e293b">Feedback</text>
+    <text x="40" y="534" font-size="12.5" fill="#64748b">Next-token prediction</text>
+    <text x="40" y="552" font-size="12.5" fill="#64748b">(on the response)</text>
+    <use href="#iconGains" x="16" y="576" width="16" height="16"/>
+    <text x="40" y="589" font-size="13" font-weight="700" fill="#1e293b">Gains</text>
+    <text x="40" y="608" font-size="12.5" fill="#64748b">Assistant behavior,</text>
+    <text x="40" y="626" font-size="12.5" fill="#64748b">useful and structured replies</text>
+  </g>
+
+  <!-- 4 Preference -->
+  <g transform="translate(892,92)">
+    <rect width="272" height="700" rx="18" fill="#fdf1e6" stroke="#f8e2cc" filter="url(#cardShadow)"/>
+    <circle cx="28" cy="28" r="13" fill="#f5a524"/>
+    <text x="28" y="33" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text>
+    <text x="50" y="26" font-size="15" font-weight="700" fill="#0f172a">Preference Tuning</text>
+    <text x="50" y="44" font-size="12" fill="#64748b">(RLHF / DPO)</text>
+    <text x="16" y="72" font-size="13" fill="#475569"><tspan font-weight="700" fill="#334155">Goal:</tspan> Learn which answer</text>
+    <text x="16" y="90" font-size="13" fill="#475569">people prefer (helpfulness,</text>
+    <text x="16" y="108" font-size="13" fill="#475569">tone, safety, etc.).</text>
+    <rect x="14" y="124" width="244" height="284" rx="14" fill="#ffffff" stroke="#f8eee4"/>
+    <g transform="translate(14,124)">
+      <rect x="10" y="22" width="108" height="176" rx="12" fill="#f0fdf4" stroke="#86efac" stroke-width="1.6"/>
+      <circle cx="100" cy="40" r="11" fill="#22c55e"/>
+      <path d="M94 40 l4 4 l8 -9" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="22" y="78" font-size="12" fill="#166534">Here's a safe</text>
+      <text x="22" y="96" font-size="12" fill="#166534">and detailed</text>
+      <text x="22" y="114" font-size="12" fill="#166534">answer</text>
+      <rect x="126" y="22" width="108" height="176" rx="12" fill="#fff1f2" stroke="#fda4af" stroke-width="1.6"/>
+      <circle cx="216" cy="40" r="11" fill="#ef4444"/>
+      <path d="M211 35 l10 10 M221 35 l-10 10" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+      <text x="180" y="108" text-anchor="middle" font-size="16" font-weight="700" fill="#be123c">No.</text>
+      <text x="122" y="230" text-anchor="middle" font-size="12" fill="#94a3b8">Human preference</text>
+    </g>
+    <use href="#iconData" x="16" y="428" width="16" height="16"/>
+    <text x="40" y="441" font-size="13" font-weight="700" fill="#1e293b">Data</text>
+    <text x="40" y="460" font-size="12.5" fill="#64748b">Chosen vs. rejected</text>
+    <text x="40" y="478" font-size="12.5" fill="#64748b">answer pairs</text>
+    <use href="#iconFeedback" x="16" y="502" width="16" height="16"/>
+    <text x="40" y="515" font-size="13" font-weight="700" fill="#1e293b">Feedback</text>
+    <text x="40" y="534" font-size="12.5" fill="#64748b">Human preference</text>
+    <text x="40" y="552" font-size="12.5" fill="#64748b">(e.g., RLHF or DPO)</text>
+    <use href="#iconGains" x="16" y="576" width="16" height="16"/>
+    <text x="40" y="589" font-size="13" font-weight="700" fill="#1e293b">Gains</text>
+    <text x="40" y="608" font-size="12.5" fill="#64748b">Prefer more helpful,</text>
+    <text x="40" y="626" font-size="12.5" fill="#64748b">harmless, higher-quality</text>
+    <text x="40" y="644" font-size="12.5" fill="#64748b">responses</text>
+  </g>
+
+  <!-- 5 Reasoning RL -->
+  <g transform="translate(1182,92)">
+    <rect width="272" height="700" rx="18" fill="#e7f7ee" stroke="#d0f0de" filter="url(#cardShadow)"/>
+    <circle cx="28" cy="28" r="13" fill="#22a85a"/>
+    <text x="28" y="33" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">5</text>
+    <text x="50" y="26" font-size="16" font-weight="700" fill="#0f172a">Reasoning RL</text>
+    <text x="50" y="44" font-size="12" fill="#64748b">(RLVR / GRPO)</text>
+    <text x="16" y="72" font-size="13" fill="#475569"><tspan font-weight="700" fill="#334155">Goal:</tspan> Improve reasoning by</text>
+    <text x="16" y="90" font-size="13" fill="#475569">practicing on its own attempts</text>
+    <text x="16" y="108" font-size="13" fill="#475569">with verifiable outcomes.</text>
+    <rect x="14" y="124" width="244" height="284" rx="14" fill="#ffffff" stroke="#e5f6ec"/>
+    <g transform="translate(14,124)">
+      <text x="122" y="48" text-anchor="middle" font-size="13" font-weight="600" fill="#1e293b">How many teddy</text>
+      <text x="122" y="66" text-anchor="middle" font-size="13" font-weight="600" fill="#1e293b">bears are there?</text>
+      <use href="#bear" x="28" y="88" width="52" height="58"/>
+      <use href="#bear" x="96" y="88" width="52" height="58"/>
+      <use href="#bear" x="164" y="88" width="52" height="58"/>
+      <rect x="62" y="176" width="120" height="32" rx="16" fill="#22c55e"/>
+      <text x="122" y="197" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Correct (+1)</text>
+    </g>
+    <use href="#iconData" x="16" y="428" width="16" height="16"/>
+    <text x="40" y="441" font-size="13" font-weight="700" fill="#1e293b">Data</text>
+    <text x="40" y="460" font-size="12.5" fill="#64748b">Problems with a ground</text>
+    <text x="40" y="478" font-size="12.5" fill="#64748b">truth or test (math, code)</text>
+    <use href="#iconFeedback" x="16" y="502" width="16" height="16"/>
+    <text x="40" y="515" font-size="13" font-weight="700" fill="#1e293b">Feedback</text>
+    <text x="40" y="534" font-size="12.5" fill="#64748b">Verifiable reward</text>
+    <text x="40" y="552" font-size="12.5" fill="#64748b">(e.g., 1/0)</text>
+    <use href="#iconGains" x="16" y="576" width="16" height="16"/>
+    <text x="40" y="589" font-size="13" font-weight="700" fill="#1e293b">Gains</text>
+    <text x="40" y="608" font-size="12.5" fill="#64748b">Better problem-solving</text>
+    <text x="40" y="626" font-size="12.5" fill="#64748b">through on-policy practice</text>
+  </g>
+
+  <!-- 6 On-policy distillation -->
+  <g transform="translate(1472,92)">
+    <rect width="272" height="700" rx="18" fill="#e7f2fc" stroke="#d4e6f8" filter="url(#cardShadow)"/>
+    <circle cx="28" cy="28" r="13" fill="#3b82f6"/>
+    <text x="28" y="33" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">6</text>
+    <text x="50" y="24" font-size="14" font-weight="700" fill="#0f172a">On-Policy Distillation</text>
+    <text x="50" y="42" font-size="12" fill="#64748b">(OPD)</text>
+    <text x="16" y="68" font-size="13" fill="#475569"><tspan font-weight="700" fill="#334155">Goal:</tspan> Get dense, token-level</text>
+    <text x="16" y="86" font-size="13" fill="#475569">guidance on the model's own</text>
+    <text x="16" y="104" font-size="13" fill="#475569">outputs, and keep earlier skills.</text>
+    <rect x="14" y="124" width="244" height="284" rx="14" fill="#ffffff" stroke="#e6eef6"/>
+    <g transform="translate(14,124)">
+      <rect x="8" y="36" width="100" height="92" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+      <text x="58" y="72" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">Student</text>
+      <text x="58" y="92" text-anchor="middle" font-size="11" fill="#64748b">its own rollout</text>
+      <rect x="136" y="28" width="100" height="108" rx="12" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.5"/>
+      <text x="186" y="58" text-anchor="middle" font-size="13" font-weight="700" fill="#6d28d9">Teacher</text>
+      <text x="186" y="78" text-anchor="middle" font-size="11" fill="#64748b">stronger, hint, or</text>
+      <text x="186" y="94" text-anchor="middle" font-size="11" fill="#64748b">earlier checkpoint</text>
+      <line x1="108" y1="82" x2="128" y2="82" stroke="#94a3b8" stroke-width="1.6"/>
+      <polygon points="128,77 136,82 128,87" fill="#94a3b8"/>
+      <line x1="122" y1="148" x2="122" y2="176" stroke="#0f766e" stroke-width="1.6"/>
+      <polygon points="117,174 122,184 127,174" fill="#0f766e"/>
+      <text x="122" y="206" text-anchor="middle" font-size="12" font-weight="600" fill="#0f766e">Token-level guidance</text>
+      <text x="122" y="224" text-anchor="middle" font-size="12" font-weight="600" fill="#0f766e">(dense)</text>
+    </g>
+    <use href="#iconData" x="16" y="428" width="16" height="16"/>
+    <text x="40" y="441" font-size="13" font-weight="700" fill="#1e293b">Data</text>
+    <text x="40" y="460" font-size="12.5" fill="#64748b">Student-generated</text>
+    <text x="40" y="478" font-size="12.5" fill="#64748b">sequences</text>
+    <use href="#iconFeedback" x="16" y="502" width="16" height="16"/>
+    <text x="40" y="515" font-size="13" font-weight="700" fill="#1e293b">Feedback</text>
+    <text x="40" y="534" font-size="12.5" fill="#64748b">Teacher's next-token</text>
+    <text x="40" y="552" font-size="12.5" fill="#64748b">predictions (KL)</text>
+    <use href="#iconGains" x="16" y="576" width="16" height="16"/>
+    <text x="40" y="589" font-size="13" font-weight="700" fill="#1e293b">Gains</text>
+    <text x="40" y="608" font-size="12.5" fill="#64748b">More reliable reasoning,</text>
+    <text x="40" y="626" font-size="12.5" fill="#64748b">and earlier skills stay</text>
+  </g>
+
+  <path d="M48 816 H1690 L1738 845 L1690 874 H48 A18 18 0 0 1 30 856 V834 A18 18 0 0 1 48 816 Z" fill="url(#grow)"/>
+  <text x="300" y="850" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">From general text understanding ...</text>
+  <text x="883" y="850" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">... to helpful and preferred behavior ...</text>
+  <text x="1460" y="850" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">... to self-improving, reliable reasoning.</text>
+</svg>

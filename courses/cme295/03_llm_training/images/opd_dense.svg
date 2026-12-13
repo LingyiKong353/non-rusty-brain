@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="760" height="540" fill="#ffffff"/>
+
+  <text x="24" y="34" font-size="20" font-weight="700" fill="#111827">Why is the feedback dense?</text>
+  <text x="24" y="60" font-size="15" fill="#374151">The comparison happens at every generated token, not only at the final one.</text>
+
+  <rect x="16" y="80" width="728" height="440" rx="16" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+
+  <text x="40" y="116" font-size="16" font-weight="700" fill="#111827">On-policy distillation</text>
+
+  <rect x="40" y="136" width="180" height="48" rx="10" fill="#eef3fb" stroke="#5b7cfa" stroke-width="1.6"/>
+  <text x="130" y="166" font-size="16" font-weight="600" fill="#1e3a8a" text-anchor="middle">a</text>
+  <rect x="250" y="136" width="180" height="48" rx="10" fill="#eef3fb" stroke="#5b7cfa" stroke-width="1.6"/>
+  <text x="340" y="166" font-size="16" font-weight="600" fill="#1e3a8a" text-anchor="middle">small</text>
+  <rect x="460" y="136" width="180" height="48" rx="10" fill="#eef3fb" stroke="#5b7cfa" stroke-width="1.6"/>
+  <text x="550" y="166" font-size="16" font-weight="600" fill="#1e3a8a" text-anchor="middle">animal</text>
+
+  <line x1="130" y1="184" x2="130" y2="214" stroke="#9ca3af" stroke-width="1.4"/>
+  <polygon points="130,184 125,196 135,196" fill="#9ca3af"/>
+  <line x1="340" y1="184" x2="340" y2="214" stroke="#9ca3af" stroke-width="1.4"/>
+  <polygon points="340,184 335,196 345,196" fill="#9ca3af"/>
+  <line x1="550" y1="184" x2="550" y2="214" stroke="#9ca3af" stroke-width="1.4"/>
+  <polygon points="550,184 545,196 555,196" fill="#9ca3af"/>
+
+  <rect x="40" y="214" width="180" height="72" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="130" y="242" font-size="14" font-weight="600" fill="#178a48" text-anchor="middle">Teacher</text>
+  <text x="130" y="268" font-size="18" fill="#111827" text-anchor="middle">L1</text>
+  <rect x="250" y="214" width="180" height="72" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="340" y="242" font-size="14" font-weight="600" fill="#178a48" text-anchor="middle">Teacher</text>
+  <text x="340" y="268" font-size="18" fill="#111827" text-anchor="middle">L2</text>
+  <rect x="460" y="214" width="180" height="72" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="550" y="242" font-size="14" font-weight="600" fill="#178a48" text-anchor="middle">Teacher</text>
+  <text x="550" y="268" font-size="18" fill="#111827" text-anchor="middle">L3</text>
+
+  <text x="380" y="328" font-size="20" fill="#111827" text-anchor="middle">L_OPD = (L1 + L2 + L3) / 3</text>
+
+  <text x="40" y="372" font-size="16" font-weight="700" fill="#111827">Verifiable RL</text>
+  <rect x="40" y="388" width="140" height="44" rx="10" fill="#f3f4f6" stroke="#e5e7eb"/>
+  <text x="110" y="416" font-size="16" font-weight="600" fill="#6b7280" text-anchor="middle">a</text>
+  <rect x="196" y="388" width="140" height="44" rx="10" fill="#f3f4f6" stroke="#e5e7eb"/>
+  <text x="266" y="416" font-size="16" font-weight="600" fill="#6b7280" text-anchor="middle">small</text>
+  <rect x="352" y="388" width="140" height="44" rx="10" fill="#f3f4f6" stroke="#e5e7eb"/>
+  <text x="422" y="416" font-size="16" font-weight="600" fill="#6b7280" text-anchor="middle">animal</text>
+  <text x="512" y="416" font-size="18" fill="#9ca3af" text-anchor="middle">&#8594;</text>
+  <rect x="540" y="382" width="120" height="56" rx="10" fill="#fff5f5" stroke="#fca5a5"/>
+  <text x="600" y="404" font-size="13" fill="#6b7280" text-anchor="middle">Final reward</text>
+  <text x="600" y="426" font-size="20" font-weight="700" fill="#dc2626" text-anchor="middle">0</text>
+
+  <text x="40" y="480" font-size="14" fill="#6b7280">One outcome-level reward, not a separate teacher signal at each position.</text>
+</svg>

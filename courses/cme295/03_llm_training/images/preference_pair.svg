@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="900" height="330" fill="#ffffff"/>
+
+  <!-- prompt -->
+  <rect x="250" y="15" width="400" height="44" rx="8" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5"/>
+  <text x="450" y="43" font-size="15" text-anchor="middle" fill="#37474f">Prompt: "Can I put my teddy bear in the washer?"</text>
+
+  <path d="M380,59 L230,95" stroke="#78909c" stroke-width="1.5" fill="none"/>
+  <path d="M520,59 L670,95" stroke="#78909c" stroke-width="1.5" fill="none"/>
+
+  <!-- chosen -->
+  <rect x="30" y="95" width="400" height="110" rx="10" fill="#e8f5e9" stroke="#43a047" stroke-width="2"/>
+  <text x="230" y="120" font-size="15" font-weight="bold" text-anchor="middle" fill="#2e7d32">Chosen</text>
+  <text x="230" y="146" font-size="14" text-anchor="middle" fill="#1b5e20">"No, it might get damaged. Hand wash it</text>
+  <text x="230" y="166" font-size="14" text-anchor="middle" fill="#1b5e20">with mild soap and let it air dry."</text>
+  <text x="230" y="193" font-size="14" text-anchor="middle" fill="#2e7d32">reward model score: <tspan font-weight="bold">2.0</tspan></text>
+
+  <!-- rejected -->
+  <rect x="470" y="95" width="400" height="110" rx="10" fill="#ffebee" stroke="#e53935" stroke-width="2"/>
+  <text x="670" y="120" font-size="15" font-weight="bold" text-anchor="middle" fill="#c62828">Rejected</text>
+  <text x="670" y="156" font-size="14" text-anchor="middle" fill="#b71c1c">"No."</text>
+  <text x="670" y="193" font-size="14" text-anchor="middle" fill="#c62828">reward model score: <tspan font-weight="bold">0.5</tspan></text>
+
+  <!-- math -->
+  <rect x="150" y="235" width="600" height="75" rx="10" fill="#fafafa" stroke="#b0bec5"/>
+  <text x="450" y="263" font-size="15" text-anchor="middle" fill="#263238">P(chosen wins) = σ(2.0 − 0.5) = σ(1.5) = <tspan font-weight="bold">0.82</tspan></text>
+  <text x="450" y="291" font-size="15" text-anchor="middle" fill="#263238">loss = −ln 0.82 = <tspan font-weight="bold">0.20</tspan>   (small: the scores already agree with people)</text>
+</svg>
